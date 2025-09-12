@@ -4,79 +4,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aaditya Singh Naruka - Data Analyst Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Aaditya Singh Naruka - Portfolio</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: white;
+            color: #333;
+            transition: background-color 0.5s, color 0.5s;
+        }
+
+        .dark-theme {
+            background-color: #121212;
+            color: #f1f1f1;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #007bff;
+            color: white;
+        }
+
+        header img {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 10px 0;
+        }
+
+        .contact-links {
+            margin-top: 15px;
+            font-size: 1.2em;
+        }
+
+        .contact-links a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 20px;
+        }
+
+        nav button {
+            padding: 10px 20px;
+            cursor: pointer;
+            border: none;
+            background-color: #007bff;
+            color: white;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        nav button:hover {
+            background-color: #0056b3;
+        }
+
+        section {
+            display: none;
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        .theme-toggle {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            padding: 10px 15px;
+            cursor: pointer;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
 </head>
 
 <body>
+
+    <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+
     <header>
+        <img src="Professional Image.jpg" alt="Aaditya Singh Naruka">
         <h1>Aaditya Singh Naruka</h1>
-        <h2>Data Analyst | Aspiring Data Scientist</h2>
-        <button id="theme-toggle">Toggle Theme</button>
+        <h3>Data Analyst | B.Tech Final Year | AI & Data Science Enthusiast</h3>
+        <div class="contact-links">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=singhadi2306@gmail.com">📧 Gmail</a>
+            <a href="https://www.linkedin.com/in/aadityasinghnaruka" target="_blank">🔗 LinkedIn</a>
+            <a href="https://github.com/Aaditya-Singh0423" target="_blank">🐙 GitHub</a>
+        </div>
     </header>
 
-    <section id="about">
-        <h3>About Me</h3>
-        <p>Final-year B.Tech Computer Science student with hands-on experience in data analysis and machine learning using Python. Passionate about applying data-driven insights and AI-ML techniques to contribute to business growth while enhancing my technical expertise in data science.</p>
-    </section>
+    <nav>
+        <button onclick="showSection('education')">Education</button>
+        <button onclick="showSection('skills')">Skills</button>
+        <button onclick="showSection('projects')">Projects</button>
+        <button onclick="showSection('internships')">Internships & Trainings</button>
+    </nav>
 
     <section id="education">
-        <h3>Education & Certifications</h3>
-        <ul>
-            <li><strong>B.Tech - Computer Science Engineering</strong><br>Rajasthan Technical University / Arya Group of Colleges (2026)</li>
-            <li><strong>Certifications:</strong><br>
-                Artificial Intelligence Fundamentals - IBM SkillsBuild (2025)<br>
-                Web Security - Devtown (MSIT + Google) (2025)<br>
-                Ethical Hacking - Hacking Flix & Coding Ninja (2024)<br>
-                Artificial Intelligence - Kapidhwaj Innovations (2025)<br>
-                AI-Data Scientist - AU Foundation (2025)
-            </li>
-        </ul>
+        <h2>Education</h2>
+        <p><strong>B.Tech in Computer Science Engineering</strong><br>Rajasthan Technical University / Arya Group of Colleges<br>Graduation Year - 2026</p>
+        <p><strong>Certifications:</strong><br>
+            - Artificial Intelligence Fundamentals - IBM SkillsBuild (2025)<br>
+            - Web Security - Devtown in collab with MSIT and Google (2025)<br>
+            - Ethical Hacking - Hacking Flix and Coding Ninja (2024)<br>
+            - Artificial Intelligence - Kapidhwaj Innovations (2025)<br>
+            - AI-Data Scientist - AU Foundation (2025)
+        </p>
     </section>
 
     <section id="skills">
-        <h3>Skills</h3>
-        <ul>
-            <li>Data Analysis: Python, Excel, Power BI, SQL (Basic)</li>
-            <li>Programming: Python, Java (Basic), SQL (Basic)</li>
-            <li>Libraries & Frameworks: NumPy, Pandas, Matplotlib, TensorFlow, Seaborn, Scikit-learn, NLP (Basic)</li>
-            <li>Version Control: Git, GitHub</li>
-            <li>Soft Skills: Critical Thinking, Time Management, Documentation & Reporting, Decision-Making</li>
-        </ul>
+        <h2>Skills</h2>
+        <p><strong>Data Analysis:</strong> Python, Microsoft Excel, Power BI, SQL (Basic)</p>
+        <p><strong>Programming Languages:</strong> Python, JAVA (Basic), SQL (Basic)</p>
+        <p><strong>Libraries & Frameworks:</strong> NumPy, Pandas, Matplotlib, TensorFlow, Seaborn, Sci-kit Learn, NLP (Basic)</p>
+        <p><strong>Version Control:</strong> Git, GitHub</p>
+        <p><strong>Soft Skills:</strong> Critical Thinking, Time Management, Documentation & Reporting, Decision-Making</p>
     </section>
 
     <section id="projects">
-        <h3>Projects</h3>
-        <ul>
-            <li><strong>Employee Salary Prediction:</strong> Analyzed employee data and built an ML model to predict salaries for data-driven decision-making.</li>
-            <li><strong>Email Spam & Ham Classification:</strong> Analyzed email datasets and classified spam vs ham using ML.</li>
-            <li><strong>Bike Price Prediction:</strong> Developed a predictive model estimating bike prices based on historical data.</li>
-        </ul>
+        <h2>Projects</h2>
+        <p><strong>Employee Salary Prediction:</strong> Analyzed employee data and built an ML model to predict salaries, enhancing data-driven decision-making.</p>
+        <p><strong>Email Spam & Ham Classification:</strong> Processed and analyzed email datasets to classify spam vs. ham using machine learning for data insights.</p>
+        <p><strong>Bike Price Prediction:</strong> Performed data cleaning and feature analysis to develop a predictive model estimating bike prices based on historical data.</p>
     </section>
 
-    <section id="experience">
-        <h3>Internships & Trainings</h3>
-        <ul>
-            <li><strong>AI/ML Intern - Edunet Foundation</strong> (Jun 2025 - Jul 2025): Core ML concepts, model development, deployed Employee Salary Prediction.</li>
-            <li><strong>Industrial Training – Upflairs</strong> (Mar 2025 – May 2025): Hands-on ML/DL applications, supervised/unsupervised learning, NLP, data preprocessing.</li>
-            <li><strong>AI/ML Intern - Extion Infotech</strong> (Jul 2024 - Sep 2024): Model training, evaluation, integration using Python, Scikit-learn, TensorFlow, NLP.</li>
-        </ul>
+    <section id="internships">
+        <h2>Internships & Trainings</h2>
+        <p><strong>AI/ML Intern - Edunet Foundation (June 2025 - July 2025):</strong> Intensive training on core ML concepts, model development, and deployment using Python.</p>
+        <p><strong>Industrial Training - Upflairs (Mar 2025 – May 2025):</strong> Gained hands-on experience through real-world projects covering deep learning, supervised/unsupervised learning, NLP, and data preprocessing.</p>
+        <p><strong>AI/ML Intern - Extion Infotech (July 2024 - Sept 2024):</strong> Practical experience in model training, evaluation, and integration using Python, Scikit-learn, TensorFlow, and NLP libraries.</p>
     </section>
 
-    <section id="contact">
-        <h3>Contact Me</h3>
-        <p>Email: <a href="mailto:singhadi2306@gmail.com" target="_blank">singhadi2306@gmail.com</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/aadityasinghnaruka" target="_blank">linkedin.com/in/aadityasinghnaruka</a></p>
-        <p>GitHub: <a href="https://github.com/Aaditya-Singh0423" target="_blank">github.com/Aaditya-Singh0423</a></p>
-        <p>Phone: +91-8955768461</p>
-        <p>Address: Shyam Nagar, Jaipur, Rajasthan (302019)</p>
-    </section>
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle('dark-theme');
+        }
 
-    <footer>
-        <p>&copy; Aaditya Singh Naruka | Data Analyst Portfolio</p>
-    </footer>
+        function showSection(sectionId) {
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+        }
 
-    <script src="script.js"></script>
+        // Show the first section by default
+        showSection('education');
+    </script>
 </body>
 
 </html>
